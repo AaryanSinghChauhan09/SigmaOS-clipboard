@@ -1,0 +1,4 @@
+[component]
+name="SigmaOS-clipboard"
+tier=1
+language="rust"
