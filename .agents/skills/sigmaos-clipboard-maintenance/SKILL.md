@@ -1,6 +1,6 @@
 ---
 name: sigmaos-clipboard-maintenance
-description: Maintain SigmaOS-clipboard (system): Maintain SigmaOS-clipboard implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-clipboard (system): Maintain SigmaOS-clipboard implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-clipboard Maintenance & Parity Skill
