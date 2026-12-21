@@ -3,3 +3,7 @@ name="SigmaOS-clipboard"
 description = "Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
 tier=1
 language="rust"
+
+[maturity]
+status = "Scaffold"
+test_evidence = "cargo test"
