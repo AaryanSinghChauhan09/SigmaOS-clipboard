@@ -1,6 +1,6 @@
 # SigmaOS-clipboard Component Wiki
 
-SigmaOS SigmaOS-clipboard component
+Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Overview
 
