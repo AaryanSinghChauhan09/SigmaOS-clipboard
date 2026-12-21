@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-clipboard
-- **Description:** (no description)
+- **Description:** Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 - **Implementation:** Rust crate — 1 source file(s), ~56 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize AGENTS.md title to repo name (2026-12-20)
+- **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
