@@ -4,6 +4,10 @@ description = "Clipboard manager component for SigmaOS — currently a minimal s
 tier=1
 language="rust"
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "Scaffold"
 test_evidence = "cargo test"
