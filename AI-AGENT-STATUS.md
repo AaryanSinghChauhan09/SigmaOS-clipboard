@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-clipboard
 - **Description:** Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 - **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~78 LOC
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** Scaffold
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,8 +25,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `unknown`
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- **Declared maturity:** `Scaffold`
+- **Test evidence:** cargo test
+- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
