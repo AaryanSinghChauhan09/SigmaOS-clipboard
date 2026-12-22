@@ -3,7 +3,7 @@ name="sigmaos-clipboard"
 version="0.1.0"
 edition="2021"
 license="GPL-3.0-or-later"
-description="SigmaOS: SigmaOS-clipboard"
+description="Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
 [[bin]]
 name="sigmaos-clipboard"
 path="src/main.rs"
