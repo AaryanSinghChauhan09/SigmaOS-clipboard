@@ -1,6 +1,15 @@
 # AGENTS.md — SigmaOS-clipboard
 No unsafe. GPL-3.0-or-later. SigmaOS identity. AAA tests. No secrets.
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
 ## Repository Skill
 
 - Read `.agents/skills/sigmaos-clipboard-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
