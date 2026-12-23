@@ -24,9 +24,11 @@
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Test evidence:** cargo test
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Primary-selection support, image clipboard, picker TUI, wl-paste-event-driven watch instead of polling
+- **Test evidence:** 7 AAA unit tests (history record/dedupe/order/cap, JSON roundtrip, corrupt-load, usage coverage); cargo clippy -D warnings clean; fmt clean; smoke-tested get/set on X11
+- Declared next milestone: Primary-selection support, image clipboard, picker TUI, wl-paste-event-driven watch instead of polling
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 <!-- sigmaos-whats-next:end -->

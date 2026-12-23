@@ -1,26 +1,50 @@
 # SigmaOS-clipboard
 
-- **Description:** Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** Scaffold
-- **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
+- **Description:** Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history
+- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** Rust crate — 1 source file(s), ~284 non-empty LOC
 - **Tests:** inline/unit tests detected
+- **Provides:** `sigmaos-clipboard`
 - **Depends on:** `SigmaOS-system`
+
+## CLI
+
+```
+sigmaos-clipboard — SigmaOS clipboard manager
+
+USAGE:
+    sigmaos-clipboard get                      Print clipboard text to stdout
+    sigmaos-clipboard set <text>               Copy text to the clipboard
+    sigmaos-clipboard set -                   Copy stdin to the clipboard
+    sigmaos-clipboard history [N]               List history (default 20, newest first)
+    sigmaos-clipboard clear                     Clear the history store
+    sigmaos-clipboard watch                     Record clipboard changes to history
+    sigmaos-clipboard --help | --version
+
+HISTORY FILE:
+    $XDG_DATA_HOME/sigmaos/clipboard/history.json  (default ~/.local/share/...)
+```
+
+## Next milestone
+
+Primary-selection support, image clipboard, picker TUI, wl-paste-event-driven watch instead of polling
 
 ## Test evidence
 
-cargo test
+7 AAA unit tests (history record/dedupe/order/cap, JSON roundtrip, corrupt-load, usage coverage); cargo clippy -D warnings clean; fmt clean; smoke-tested get/set on X11
 
 ## Quick start
 
 ```sh
 cargo build --release
-cargo run --release --
+cargo run --release -- --help
 # or install: cargo install --path .
 ```
 
 ## What's next
 
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- Declared next milestone: Primary-selection support, image clipboard, picker TUI, wl-paste-event-driven watch instead of polling
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test

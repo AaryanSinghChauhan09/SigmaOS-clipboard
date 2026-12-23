@@ -4,6 +4,8 @@
 
 ### Added
 
+- real clipboard manager: get/set/history/clear/watch via arboard (Wayland data-control + X11), persistent capped JSON history (2026-12-24)
+
 - initial SigmaOS-clipboard (2026-12-11, `91858b8`)
 
 ### Fixed

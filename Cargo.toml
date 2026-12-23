@@ -1,11 +1,13 @@
 [package]
 name="sigmaos-clipboard"
-version="0.1.0"
+version="0.2.0"
 edition="2021"
 license="GPL-3.0-or-later"
-description="Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity"
+description="Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history"
 [[bin]]
 name="sigmaos-clipboard"
 path="src/main.rs"
 [dependencies]
-serde={version="1.0",features=["derive"]}
+arboard = { version = "3.7", features = ["wayland-data-control"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
