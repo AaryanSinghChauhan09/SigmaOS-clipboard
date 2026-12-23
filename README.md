@@ -1,9 +1,14 @@
 # SigmaOS-clipboard
 
 - **Description:** Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** Scaffold
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
 - **Tests:** none detected
+- **Depends on:** `SigmaOS-system`
+
+## Test evidence
+
+cargo test
 
 ## Quick start
 
@@ -15,7 +20,7 @@ cargo run --release --
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
@@ -44,3 +49,7 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — declared dependency
