@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-clipboard` code, tests, manifests, or
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 1 |
 | **Provides** | None declared |
-| **Depends on** | None declared |
+| **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
