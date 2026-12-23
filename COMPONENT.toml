@@ -1,6 +1,7 @@
 [component]
 name="SigmaOS-clipboard"
 description = "Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history"
+license = "GPL-3.0-or-later"
 tier=1
 language="rust"
 
