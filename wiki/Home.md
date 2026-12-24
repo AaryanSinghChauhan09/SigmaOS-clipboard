@@ -2,7 +2,7 @@
 
 Welcome to the SigmaOS-clipboard documentation.
 
-Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity.
+Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history.
 
 ## Pages
 

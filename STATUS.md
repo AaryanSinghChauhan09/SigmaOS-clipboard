@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- **Description:** Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history
 - **Category / Domain:** `system` (CLI Utilities, Coreutils, Developer Tools & Libraries)
 - **Primary Language:** `Rust` · **Source Files:** 1 (55 non-empty LOC) · **Dedicated Test Files:** 0
 - **Rust Safety Guard (`#![forbid(unsafe_code)]`):** Yes
